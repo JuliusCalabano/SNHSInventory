@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSTC-SNHS Inventory</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" type="image/png" href="./CSTC.png">
+</head>
+<body>
+    
+    <form action="https://docs.google.com/forms/d/e/1FAIpQLScQHTog3ogXkbGpy8-OSYEcHXmIk9XFqg8b9XqVNbcZ2zNScg/formResponse"
+    method="POST"
+    target="hidden_iframe"
+    onsubmit="submitted()">
+
+        <label>Name of Item</label>
+        <input type="text" name="entry.187198391" placeholder="Enter your the name of Item">
+
+        <label>Quantity</label>
+        <input type="text" name="entry.1715402913" placeholder="Enter your Quantity" >
+
+        <label>Unit</label>
+            <select name="entry.894693219" required>
+                <option value="Consumable" disabled selected>Piece</option>
+                <option value="Reusable">Unit</option>
+                <option value="Others">Box</option>
+                <option value="Others">Bottle</option>
+                <option value="Others">Pack</option>
+            </select>
+
+        <label>Size</label>
+        <input type="text" name="entry.1986999506" placeholder="Enter Size" >
+
+        <label>DATE of Expiration</label>
+        <input type="date" name="entry.488477491" placeholder="Enter date of Expiration" >
+
+        <label>Brand</label>
+        <input type="text" name="entry.2093810471" placeholder="Enter Brand of Item" >
+
+        
+
+        <label>Remarks</label>
+            <select name="entry.901063047" required>
+                <option value="Consumable" disabled selected>Consumable</option>
+                <option value="Reusable">Reusable</option>
+                <option value="Others">Others</option>
+            </select>
+
+
+        <label>Other note</label>
+        <input type="text" name="entry.1374892062" placeholder="Other Note" >
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <iframe name="hidden_iframe" style="display:none;"></iframe>
+
+    <p id="msg" style="display:none;color:green;">
+    ✅ Response Submitted!
+    </p>
+
+<script>
+function submitted(){
+ document.getElementById("msg").style.display="block";
+}
+
+
+</script>
+</body>
+</html>
+
